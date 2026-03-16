@@ -6,6 +6,9 @@ author_profile: true
 published: true
 ---
 
+- **[Workload-Aware Incremental Reclustering in Cloud Data Warehouses](https://arxiv.org/abs/2602.23289)**  
+  Yipeng Liu, Renfei Zhou, Jiaqi Yan, and Huanchen Zhang  
+  In SIGMOD 2026
 - **[Succinct Dynamic Rank/Select: Bypassing the Tree-Structure Bottleneck](https://arxiv.org/abs/2510.19175)**  
   with William Kuszmaul and Jingxun Liang  
   In SODA 2026
