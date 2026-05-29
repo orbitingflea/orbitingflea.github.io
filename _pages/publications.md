@@ -6,6 +6,15 @@ author_profile: true
 published: true
 ---
 
+- **[Fast Concurrent Primitives Despite Contention](https://arxiv.org/abs/2604.14530)**  
+  with Michael A. Bender, Guy E. Blelloch, Martín Farach-Colton, Yang Hu, Rob Johnson, and Rotem Oshman  
+  In SPAA 2026
+- **The Local/Global Disk Problem: How to Use Shared High-Bandwidth Storage Economically**  
+  with Michael A. Bender, Philip Bille, Martín Farach-Colton, Jeremy Fineman, Inge Li Gørtz, Michael T. Goodrich, Hanna Komlós, Bradley C. Kuszmaul, William Kuszmaul, Rose Silver, and Todd Veldhuizen  
+  In SPAA 2026
+- **[Local Samplers for Product Distributions](https://eccc.weizmann.ac.il/report/2025/164/)**  
+  with Jordan Horacsek, Chin Ho Lee, Igor Shinkar, and Emanuele Viola  
+  In ICALP 2026
 - **[Workload-Aware Incremental Reclustering in Cloud Data Warehouses](https://arxiv.org/abs/2602.23289)**  
   Yipeng Liu, Renfei Zhou, Jiaqi Yan, and Huanchen Zhang  
   In SIGMOD 2026

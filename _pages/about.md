@@ -14,6 +14,9 @@ I mainly work on classical data structures, especially hash tables and succinct 
 
 ## Selected Publications
 
+- **[Fast Concurrent Primitives Despite Contention](https://arxiv.org/abs/2604.14530)**  
+  with Michael A. Bender, Guy E. Blelloch, Martín Farach-Colton, Yang Hu, Rob Johnson, and Rotem Oshman  
+  In SPAA 2026
 - **[Succinct Dynamic Rank/Select: Bypassing the Tree-Structure Bottleneck](https://arxiv.org/abs/2510.19175)**  
   with William Kuszmaul and Jingxun Liang  
   In SODA 2026
