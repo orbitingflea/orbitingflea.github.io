@@ -14,6 +14,9 @@ I mainly work on classical data structures, especially hash tables and succinct 
 
 ## Selected Publications
 
+- **[Improving the Matrix Multiplication Exponent with Modern Optimization and AlphaEvolve](https://arxiv.org/abs/2608.16884)**  
+  Emilien Dupont, Marvin Eisenberger, Borislav Kozlovskii, Abbas Mehrabian, Francisco J. R. Ruiz, Abigail See, Renfei Zhou, Josh Alman, Virginia Vassilevska Williams, and Matej Balog  
+  arXiv preprint, 2026
 - **[Fast Concurrent Primitives Despite Contention](https://arxiv.org/abs/2604.14530)**  
   with Michael A. Bender, Guy E. Blelloch, Martín Farach-Colton, Yang Hu, Rob Johnson, and Rotem Oshman  
   In SPAA 2026

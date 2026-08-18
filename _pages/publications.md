@@ -6,6 +6,15 @@ author_profile: true
 published: true
 ---
 
+- **[Improving the Matrix Multiplication Exponent with Modern Optimization and AlphaEvolve](https://arxiv.org/abs/2608.16884)**  
+  Emilien Dupont, Marvin Eisenberger, Borislav Kozlovskii, Abbas Mehrabian, Francisco J. R. Ruiz, Abigail See, Renfei Zhou, Josh Alman, Virginia Vassilevska Williams, and Matej Balog  
+  arXiv preprint, 2026
+- **Popcorning: Repurposing Write-Optimization Buffers for Faster Queries**  
+  with Peyman Afshani, Michael A. Bender, Philip Bille, Alex Conway, Martín Farach-Colton, Jeremy Fineman, Michael T. Goodrich, Inge Li Gørtz, John Iacono, Rob Johnson, Hanna Komlós, William Kuszmaul, Rose Silver, Robert Tarjan, and Simon Rumle Tarnow  
+  In PODS 2027
+- **[Dynamic Entropy-Encoded Arrays in O(1) Time with Nearly Optimal Space](https://arxiv.org/abs/2608.06066)**  
+  with Guy E. Blelloch, Yang Hu, William Kuszmaul, and Tianxiao Li  
+  In FOCS 2026
 - **[Fast Concurrent Primitives Despite Contention](https://arxiv.org/abs/2604.14530)**  
   with Michael A. Bender, Guy E. Blelloch, Martín Farach-Colton, Yang Hu, Rob Johnson, and Rotem Oshman  
   In SPAA 2026
