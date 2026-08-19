@@ -20,7 +20,8 @@ published: true
   In SPAA 2026
 - **[The Local/Global Disk Problem: How to Use Shared High-Bandwidth Storage Economically](https://doi.org/10.1145/3816782.3819205)**  
   with Michael A. Bender, Philip Bille, Martín Farach-Colton, Jeremy Fineman, Inge Li Gørtz, Michael T. Goodrich, Hanna Komlós, Bradley C. Kuszmaul, William Kuszmaul, Rose Silver, and Todd Veldhuizen  
-  In SPAA 2026
+  In SPAA 2026  
+  **SPAA Outstanding Paper Award**
 - **[Local Samplers for Product Distributions](https://eccc.weizmann.ac.il/report/2025/164/)**  
   with Jordan Horacsek, Chin Ho Lee, Igor Shinkar, and Emanuele Viola  
   In ICALP 2026
