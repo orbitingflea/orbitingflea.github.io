@@ -1,0 +1,222 @@
+{% include base_path %}
+
+{% assign pc_gallery = page.gallery %}
+{% assign pc_total = pc_gallery.size %}
+
+<div class="pc-carousel" data-total="{{ pc_total }}">
+  <style>
+    .pc-carousel { max-width: 800px; margin: 1.5em auto; }
+    .pc-carousel .pc-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: #f2f2f2;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .pc-carousel .pc-slide {
+      position: absolute;
+      inset: 0;
+      display: none;
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+    .pc-carousel .pc-slide.pc-active { display: block; opacity: 1; }
+    .pc-carousel .pc-full-link { display: block; width: 100%; height: 100%; }
+    .pc-carousel .pc-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      cursor: zoom-in;
+    }
+    .pc-carousel .pc-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(0, 0, 0, .45);
+      color: #fff;
+      border: none;
+      font-size: 22px;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2;
+      padding: 0;
+      transition: background 0.15s ease;
+    }
+    .pc-carousel .pc-nav:hover,
+    .pc-carousel .pc-nav:focus-visible { background: rgba(0, 0, 0, .7); }
+    .pc-carousel .pc-prev { left: 10px; }
+    .pc-carousel .pc-next { right: 10px; }
+    .pc-carousel .pc-counter {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: rgba(0, 0, 0, .45);
+      color: #fff;
+      font-size: 12px;
+      padding: 2px 8px;
+      border-radius: 10px;
+      z-index: 2;
+    }
+    .pc-carousel .pc-caption {
+      text-align: center;
+      font-size: 0.85em;
+      color: #767676;
+      margin-top: 0.5em;
+      min-height: 1.2em;
+    }
+    .pc-carousel .pc-thumbs {
+      display: flex;
+      gap: 6px;
+      justify-content: safe center;
+      overflow-x: auto;
+      margin-top: 0.5em;
+      padding-bottom: 4px;
+      scrollbar-width: thin;
+    }
+    .pc-carousel .pc-thumb {
+      flex: 0 0 auto;
+      padding: 0;
+      border: none;
+      background: none;
+      cursor: pointer;
+      opacity: .6;
+      border-radius: 4px;
+      overflow: hidden;
+      line-height: 0;
+    }
+    .pc-carousel .pc-thumb img {
+      display: block;
+      height: 64px;
+      width: auto;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+    .pc-carousel .pc-thumb.pc-thumb-active {
+      opacity: 1;
+      outline: 2px solid #4a90d9;
+      outline-offset: 1px;
+    }
+  </style>
+
+  <div class="pc-stage">
+    <button type="button" class="pc-nav pc-prev" aria-label="Previous photo">&#8249;</button>
+    <button type="button" class="pc-nav pc-next" aria-label="Next photo">&#8250;</button>
+    <div class="pc-counter"><span class="pc-counter-current">1</span> / {{ pc_total }}</div>
+    {% for img in pc_gallery %}
+      {% assign pc_src = img.image_path | prepend: "/images/" | prepend: base_path %}
+      {% assign pc_full = img.url | prepend: "/images/" | prepend: base_path %}
+      <div class="pc-slide{% if forloop.first %} pc-active{% endif %}" data-index="{{ forloop.index0 }}" data-alt="{{ img.alt | escape }}">
+        <a class="pc-full-link" href="{{ pc_full }}" target="_blank" rel="noopener noreferrer" aria-label="Open full-size photo in a new tab">
+          {% if forloop.first %}
+          <img class="pc-img" src="{{ pc_src }}" alt="{{ img.alt | escape }}" loading="eager">
+          {% else %}
+          <img class="pc-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="{{ pc_src }}" alt="{{ img.alt | escape }}" loading="lazy">
+          {% endif %}
+        </a>
+      </div>
+    {% endfor %}
+  </div>
+
+  <div class="pc-caption">{{ pc_gallery.first.alt | escape }}</div>
+
+  <div class="pc-thumbs">
+    {% for img in pc_gallery %}
+      {% assign pc_thumb_src = img.image_path | prepend: "/images/" | prepend: base_path %}
+      <button type="button" class="pc-thumb{% if forloop.first %} pc-thumb-active{% endif %}" data-index="{{ forloop.index0 }}" aria-label="Go to photo {{ forloop.index }} of {{ pc_total }}">
+        <img src="{{ pc_thumb_src }}" alt="" loading="lazy">
+      </button>
+    {% endfor %}
+  </div>
+
+  <noscript>
+    {% include gallery %}
+  </noscript>
+
+  <script>
+  (function () {
+    var roots = document.querySelectorAll('.pc-carousel');
+    Array.prototype.forEach.call(roots, function (root) {
+      var slides = Array.prototype.slice.call(root.querySelectorAll('.pc-slide'));
+      var thumbs = Array.prototype.slice.call(root.querySelectorAll('.pc-thumb'));
+      var total = slides.length;
+      if (!total) { return; }
+      var current = 0;
+      var counterEl = root.querySelector('.pc-counter-current');
+      var captionEl = root.querySelector('.pc-caption');
+      var prevBtn = root.querySelector('.pc-prev');
+      var nextBtn = root.querySelector('.pc-next');
+      var stage = root.querySelector('.pc-stage');
+
+      function loadSlide(i) {
+        var idx = ((i % total) + total) % total;
+        var img = slides[idx].querySelector('img');
+        if (img && img.getAttribute('data-src')) {
+          img.setAttribute('src', img.getAttribute('data-src'));
+          img.removeAttribute('data-src');
+        }
+      }
+
+      function ensureNeighborsLoaded(i) {
+        loadSlide(i - 1);
+        loadSlide(i);
+        loadSlide(i + 1);
+      }
+
+      function goTo(i) {
+        var idx = ((i % total) + total) % total;
+        slides[current].classList.remove('pc-active');
+        if (thumbs[current]) { thumbs[current].classList.remove('pc-thumb-active'); }
+        current = idx;
+        slides[current].classList.add('pc-active');
+        if (thumbs[current]) { thumbs[current].classList.add('pc-thumb-active'); }
+        if (counterEl) { counterEl.textContent = String(current + 1); }
+        if (captionEl) { captionEl.textContent = slides[current].getAttribute('data-alt') || ''; }
+        ensureNeighborsLoaded(current);
+        if (thumbs[current] && thumbs[current].scrollIntoView) {
+          thumbs[current].scrollIntoView({ inline: 'nearest', block: 'nearest', behavior: 'smooth' });
+        }
+      }
+
+      if (prevBtn) { prevBtn.addEventListener('click', function () { goTo(current - 1); }); }
+      if (nextBtn) { nextBtn.addEventListener('click', function () { goTo(current + 1); }); }
+
+      thumbs.forEach(function (t, i) {
+        t.addEventListener('click', function () { goTo(i); });
+      });
+
+      document.addEventListener('keydown', function (e) {
+        var active = document.activeElement;
+        var tag = active && active.tagName ? active.tagName.toLowerCase() : '';
+        if (tag === 'input' || tag === 'textarea' || tag === 'select' || (active && active.isContentEditable)) { return; }
+        if (e.key === 'ArrowLeft') { goTo(current - 1); }
+        else if (e.key === 'ArrowRight') { goTo(current + 1); }
+      });
+
+      var touchStartX = null;
+      if (stage) {
+        stage.addEventListener('touchstart', function (e) {
+          touchStartX = e.changedTouches[0].clientX;
+        }, { passive: true });
+        stage.addEventListener('touchend', function (e) {
+          if (touchStartX === null) { return; }
+          var dx = e.changedTouches[0].clientX - touchStartX;
+          if (Math.abs(dx) > 40) {
+            if (dx < 0) { goTo(current + 1); } else { goTo(current - 1); }
+          }
+          touchStartX = null;
+        }, { passive: true });
+      }
+
+      ensureNeighborsLoaded(0);
+    });
+  })();
+  </script>
+</div>

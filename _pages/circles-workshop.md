@@ -36,4 +36,4 @@ gallery:
 
 We organized a collaborative workshop on concurrent data structures, where participants worked together on a collection of research problems. Thanks to Jane Street for sponsoring us!
 
-{% include gallery %}
+{% include photo-carousel %}
