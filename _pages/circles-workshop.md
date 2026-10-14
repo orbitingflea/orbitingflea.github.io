@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: 1st Circles Workshop on Concurrent Data Structures
+title: Circles Workshop on Concurrent Data Structures 2026
 permalink: /circles-workshop/
 author_profile: false
 published: true
@@ -34,6 +34,6 @@ gallery:
 **Date**: Aug 10--14, 2026  
 **Location**: Jane Street NYC
 
-We organized a collaborative workshop on concurrent data structures, where participants worked together on a collection of research problems. Thanks to Jane Street for sponsoring us!
+We organized a collaborative workshop on concurrent data structures, where participants worked in small discussion groups to tackle a collection of research problems. The event was hosted by Jane Street and supported through Circles, the Simons Institute -- Jane Street Small Group Collaborations program. The next edition, Concurrent Circles 2027, will be held on March 8--12, 2027.
 
 {% include photo-carousel %}
