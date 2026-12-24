@@ -9,9 +9,15 @@ published: true
 - **[Improving the Matrix Multiplication Exponent with Modern Optimization and AlphaEvolve](https://arxiv.org/abs/2608.16884)**  
   Emilien Dupont\*, Marvin Eisenberger\*, Borislav Kozlovskii\*, Abbas Mehrabian\*, Francisco J. R. Ruiz\*, Abigail See\*, Renfei Zhou\*, Josh Alman, Virginia Vassilevska Williams, and Matej Balog (\*: equal contribution)  
   arXiv preprint, 2026
-- **Popcorning: Repurposing Write-Optimization Buffers for Faster Queries**  
+- **[Popcorning: Repurposing Write-Optimization Buffers for Faster Queries](https://doi.org/10.1145/3850137)**  
   with Peyman Afshani, Michael A. Bender, Philip Bille, Alex Conway, Martín Farach-Colton, Jeremy Fineman, Michael T. Goodrich, Inge Li Gørtz, John Iacono, Rob Johnson, Hanna Komlós, William Kuszmaul, Rose Silver, Robert Tarjan, and Simon Rumle Tarnow  
   In PODS 2027
+- **Stable Open Addressing and the Curse of Reappearance Dependencies**  
+  with Michael A. Bender, Bradley C. Kuszmaul, William Kuszmaul, Sike Lang, and Jingxun Liang  
+  In SODA 2027
+- **[Optimal Time-Space Tradeoff for Dynamic Difference-Encoded Dictionaries](https://arxiv.org/abs/2608.06077)**  
+  with Guy E. Blelloch, Yang Hu, William Kuszmaul, and Jingxun Liang  
+  In SODA 2027
 - **[Dynamic Entropy-Encoded Arrays in O(1) Time with Nearly Optimal Space](https://arxiv.org/abs/2608.06066)**  
   with Guy E. Blelloch, Yang Hu, William Kuszmaul, and Tianxiao Li  
   In FOCS 2026

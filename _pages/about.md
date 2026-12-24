@@ -20,18 +20,9 @@ I mainly work on data structures, especially space-efficient and concurrent data
 - **[Fast Concurrent Primitives Despite Contention](https://arxiv.org/abs/2604.14530)**  
   with Michael A. Bender, Guy E. Blelloch, Martín Farach-Colton, Yang Hu, Rob Johnson, and Rotem Oshman  
   In SPAA 2026
-- **[Succinct Dynamic Rank/Select: Bypassing the Tree-Structure Bottleneck](https://arxiv.org/abs/2510.19175)**  
-  with William Kuszmaul and Jingxun Liang  
-  In SODA 2026
 - **[Static Retrieval Revisited: To Optimality and Beyond](https://arxiv.org/abs/2510.18237)**  
   with Yang Hu, William Kuszmaul, Jingxun Liang, Huacheng Yu, and Junkai Zhang  
   In FOCS 2025
-- **[Optimal Static Dictionary with Worst-Case Constant Query Time](https://arxiv.org/abs/2412.10655)**  
-  with Yang Hu, Jingxun Liang, Huacheng Yu, and Junkai Zhang  
-  In STOC 2025
-- **[More Asymmetry Yields Faster Matrix Multiplication](https://arxiv.org/abs/2404.16349)**  
-  with Josh Alman, Ran Duan, Virginia Vassilevska Williams, Yinzhan Xu, and Zixuan Xu  
-  In SODA 2025
 - **[New Bounds for Matrix Multiplication: From Alpha to Omega](https://arxiv.org/abs/2307.07970)**  
   with Virginia Vassilevska Williams, Yinzhan Xu, and Zixuan Xu  
   In SODA 2024  
@@ -40,9 +31,6 @@ I mainly work on data structures, especially space-efficient and concurrent data
   with Ran Duan and Hongxun Wu  
   In FOCS 2023  
   **Covered in [Quanta Magazine](https://www.quantamagazine.org/new-breakthrough-brings-matrix-multiplication-closer-to-ideal-20240307/); Frontiers of Science Award 2025**
-- **[Dynamic "Succincter"](https://arxiv.org/abs/2309.12950)**  
-  with Tianxiao Li, Jingxun Liang, and Huacheng Yu  
-  In FOCS 2023
 - [**Tight Cell-Probe Lower Bounds for Dynamic Succinct Dictionaries**](https://arxiv.org/abs/2306.02253)  
   with Tianxiao Li, Jingxun Liang, and Huacheng Yu  
   In FOCS 2023  
